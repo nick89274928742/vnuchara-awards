@@ -7,6 +7,6 @@
  *            Такая же дата должна стоять в Code.gs.
  */
 window.VNUCHARA_CONFIG = {
-  API_URL: "https://script.google.com/macros/s/AKfycbwasSf4Mkv6XvLkofg6dPv8BE8kFXV31NdZ3U2-BW6dz7IM39-KMA_-RzJiVnT_fIHg/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbxWQaH6Jz1b5RY2rrMoKrKvlbOh05TwmQZC8cKgGZ3XvyDIyFDH1_YKJIQyof_0fLNFnA/exec",
   DEADLINE: "2026-12-25T09:00:00+03:00"
 };
